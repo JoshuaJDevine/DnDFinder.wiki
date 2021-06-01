@@ -1,6 +1,6 @@
 # MVP List
 
-DnD Finder is a meetup clone for finding DnD groups
+DnD Finder is a meetup clone for finding DnD groups.
 
 ## 1. Users
 
