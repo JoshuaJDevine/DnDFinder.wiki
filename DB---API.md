@@ -2,7 +2,7 @@
 
 [Schema on dbdiagram.io](https://dbdiagram.io/d/60b69f02b29a09603d178a7d)
 
-![Schema Image](https://i.imgur.com/I4WJXc1.png)
+![Schema Image](https://i.imgur.com/eud6xn9.png)
 
 ```
 Table users {
@@ -11,9 +11,12 @@ Table users {
   email string [not null, unique]
   hashedPassword string [not null, unique]
   about string
-  groupOneId integer
-  groupTwoId integer
-  groupThreeId integer
+  groupIdOne integer
+  groupIdTwo integer
+  groupIdThree integer
+  applicationIdOne integer
+  applicationIdTwo integer
+  applicationIdThree integer
   avatarUrl string
 }
 Table groups {
@@ -26,17 +29,30 @@ Table groups {
   recruiting bool [not null]
 }
 Table event {
+  id integer [pk, not null]
   startDate datetime [not null]
   endDate datetime [not null]
   location string [not null]
   groupId integer [not null]
 }
 
-ref: users.groupOneId < groups.id
-ref: users.groupTwoId < groups.id
-ref: users.groupThreeId < groups.id
+Table applications {
+  id integer [pk, not null]
+  message string [not null]
+  groupId integer [not null]
+  userId integer [not null]
+}
+
+ref: users.groupIdOne < groups.id
+ref: users.groupIdTwo < groups.id
+ref: users.groupIdThree < groups.id
+
+ref: users.applicationIdOne < applications.id
+ref: users.applicationIdTwo < applications.id
+ref: users.applicationIdThree < applications.id
 
 ref: event.groupId < groups.id
+ref: groups.id > applications.groupId
 ```
 
 # API Routes
