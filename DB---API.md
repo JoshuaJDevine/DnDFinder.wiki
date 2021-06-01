@@ -63,6 +63,6 @@ ref: event.groupId < groups.id
 * `GET api/events` - Return all events.
 * `GET api/event/:id` - Return the data for one event.
 * `PUT api/event/:id` - Update the data for one event.
-* `DELETE api/event/:id - Delete one event.
+* `DELETE api/event/:id` - Delete one event.
 
 
