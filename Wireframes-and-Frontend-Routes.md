@@ -6,7 +6,7 @@
 
 /group/:id
 
-![](https://i.imgur.com/oxqEpUL.png)
+![](https://i.imgur.com/Bha9gUJ.png)
 
 /profile/:id
 
