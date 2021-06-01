@@ -16,24 +16,24 @@ DnD Finder is a meetup clone for finding DnD groups
 * Users can view their current groups in a well formatted manner.
 * All users can view groups in a well formatted manner.
 
-## 2. Event Creation
+## 3. Event Creation
 
 * If a user is the admin for a group, that user can create events for the group
 * If a user is the admin for a group, that user can update events for the group
 * If a user is the admin for a group, that user can delete events for the group
 * All Users can view groups events in a well formatted manner.
 
-## 3. Applications
+## 4. Applications
 
 * Users can view the status of all their pending applications
 * Users who are the admin of a group can view applications to the group in a well formatted manner.
 * Users who are the admin of a group can approve or deny applications with a message for the user who applied
 
-## 3. BONUS - Searching
+## 5. BONUS - Searching
 
 * Logged in users can search groups in a well formatted manner with useful filtering tools.
 
-## 4. BONUS - Characters
+## 6. BONUS - Characters
 
 * Logged in users can edit characters
 * Logged in users can assign characters to groups
