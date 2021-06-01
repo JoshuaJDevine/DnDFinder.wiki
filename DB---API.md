@@ -1,4 +1,7 @@
 # Database Schema
+
+[Schema on dbdiagram.io](https://dbdiagram.io/d/60b69f02b29a09603d178a7d)
+
 ![Schema Image](https://i.imgur.com/I4WJXc1.png)
 
 ```
