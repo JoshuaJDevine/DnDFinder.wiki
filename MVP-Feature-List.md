@@ -2,32 +2,38 @@
 
 DnD Finder is a meetup clone for finding DnD groups
 
-## 1. New Account creation, log in, log out, and demo login
+## 1. Users
 
-* Users can sign up, log in, and log out through a navbar.
+* Users can sign up, log in, and log out through an intuitive interface.
 * Users can use a demo log in to try the site.
-* Logging in and out should keep the user on the same page.
-* Auth should be persistent 
+* Users can delete their account
 
+## 2. Groups
 
-## 3. Group Creation
+* Users can create a new group and in doing so are assigned the DM role and admin privileges.
+* Users can delete a group if they are the group admin
+* Users who are not the admin of a group can apply to a group
+* Users can view their current groups in a well formatted manner.
+* All users can view groups in a well formatted manner.
 
 ## 2. Event Creation
 
-* Logged in users can create groups
-* Logged in users can update and delete their groups
-* All Users can view groups in a well formatted manner.
-* All users can view a groups info page.
+* If a user is the admin for a group, that user can create events for the group
+* If a user is the admin for a group, that user can update events for the group
+* If a user is the admin for a group, that user can delete events for the group
+* All Users can view groups events in a well formatted manner.
 
-## 3. Searching
+## 3. Applications
 
-* Logged in users can search groups.
-* Team admins can manage the team roster.
-* Team admins can manage team dashboard page.
-* Team admins can set the team as participating in a game jam.
-* Team admins can set the team as looking for new members, as well as new member criteria.
-* Team admins can accept, reject, or remove team members.
-* Team members can leave a team.
-* All users can view open teams in a well formatted manner.
-* Bonus - Open teams can be filtered by game jam.
-* Bonus - All users can search open teams by search terms, skillsets, tags, etc.
+* Users can view the status of all their pending applications
+* Users who are the admin of a group can view applications to the group in a well formatted manner.
+* Users who are the admin of a group can approve or deny applications with a message for the user who applied
+
+## 3. BONUS - Searching
+
+* Logged in users can search groups in a well formatted manner with useful filtering tools.
+
+## 4. BONUS - Characters
+
+* Logged in users can edit characters
+* Logged in users can assign characters to groups
