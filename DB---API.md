@@ -6,7 +6,7 @@
 
 ```
 Table users {
-  id int [pk, increment] // auto-increment
+  id int [pk, increment]
   username string [not null]
   email string [not null, unique]
   hashedPassword string [not null, unique]
@@ -66,7 +66,7 @@ ref: groups.id > applications.groupId
 * `GET api/users` - Return all users.
 * `GET api/users/:id` - Returns the data for one user.
 * `PUT api/users/:id` - Update the data for one user.
-* `DELETE api/users/:id - Delete one user.
+* `DELETE api/users/:id` - Delete one user.
 
 ## Group
 * `GET api/groups` - Return all groups.
