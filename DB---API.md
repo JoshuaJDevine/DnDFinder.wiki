@@ -72,7 +72,7 @@ ref: groups.id > applications.groupId
 * `GET api/groups` - Return all groups.
 * `GET api/group/:id` - Return the data for one group.
 * `PUT api/group/:id` - Update the data for one group.
-* `DELETE api/group/:id - Delete one group.
+* `DELETE api/group/:id` - Delete one group.
 
 ## Event
 * `GET api/events` - Return all events.
