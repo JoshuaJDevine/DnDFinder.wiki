@@ -25,6 +25,7 @@ DnD Finder is a meetup clone for finding DnD groups.
 
 ## 4. Applications
 
+* Users can apply to join up to three groups (three applications or groups outstanding per user at any time)
 * Users can view the status of all their pending applications.
 * Users who are the admin of a group can view applications to the group in a well formatted manner.
 * Users who are the admin of a group can approve or deny applications with a message for the user who applied.
