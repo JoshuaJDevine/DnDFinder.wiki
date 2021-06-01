@@ -35,7 +35,6 @@ Table event {
   location string [not null]
   groupId integer [not null]
 }
-
 Table applications {
   id integer [pk, not null]
   message string [not null]
