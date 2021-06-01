@@ -38,12 +38,28 @@ ref: event.groupId < groups.id
 
 # API Routes
 
-## User
-* `GET /users` - Return all users.
-* `GET /users/:id` - Returns the data for one user
-* `POST /users` - Create a new user.
-* `POST /users/login` - Log in the user.
-* `POST /users/logout` - Logs out the user.
-* `PATCH /users/` - Update a user.
+## Auth
+* `GET /api/auth/` - Returns the data for a logged in user.
+* `POST /api/auth/login` - Logs in a user.
+* `POST /api/auth/signup` - Signup a new user.
 * `DELETE /users/:id/` - Delete a user.
+
+## User
+* `GET api/users` - Return all users.
+* `GET api/users/:id` - Returns the data for one user.
+* `PUT api/users/:id` - Update the data for one user.
+* `DELETE api/users/:id - Delete one user.
+
+## Group
+* `GET api/groups` - Return all groups.
+* `GET api/group/:id` - Return the data for one group.
+* `PUT api/group/:id` - Update the data for one group.
+* `DELETE api/group/:id - Delete one group.
+
+## Event
+* `GET api/events` - Return all events.
+* `GET api/event/:id` - Return the data for one event.
+* `PUT api/event/:id` - Update the data for one event.
+* `DELETE api/event/:id - Delete one event.
+
 
