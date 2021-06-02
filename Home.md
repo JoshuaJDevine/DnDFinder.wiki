@@ -1,4 +1,4 @@
-Welcome to the DnDFinder wiki!
+Explore the DnDFinder wiki!
 
 [MVP and feature list](https://github.com/JoshuaJDevine/DnDFinder/wiki/MVP-Feature-List)
 
