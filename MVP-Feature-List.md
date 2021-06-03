@@ -6,7 +6,6 @@ DnD Finder is a meetup clone for finding DnD groups.
 
 * Users can sign up, log in, and log out through an intuitive interface.
 * Users can use a demo log in to try the site.
-* Users can delete their account.
 
 ## 2. Groups
 
