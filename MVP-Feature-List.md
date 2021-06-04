@@ -11,7 +11,6 @@ DnD Finder is a meetup clone for finding DnD groups.
 
 * Users can create a new group and in doing so are assigned the DM role and admin privileges.
 * Users can delete a group if they are the group admin.
-* Users who are not the admin of a group can apply to a group.
 * Users can view their current groups in a well formatted manner.
 * All users can view groups in a well formatted manner.
 
@@ -24,6 +23,7 @@ DnD Finder is a meetup clone for finding DnD groups.
 
 ## 4. Applications
 
+* Users who are not the admin of a group can apply to a group.
 * Users can apply to join up to three groups (three applications or groups outstanding per user at any time)
 * Users can view the status of all their pending applications.
 * Users who are the admin of a group can view applications to the group in a well formatted manner.
