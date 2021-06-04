@@ -10,6 +10,5 @@
 ![June 3a 2021](https://i.imgur.com/o0dznFB.png)
 ![June 3b 2021](https://i.imgur.com/RWNBr1Q.png)
 
-
 # June 4, 2021
 ![June 4 2021](https://i.imgur.com/jXwSKQh.png)
