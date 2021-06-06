@@ -39,6 +39,6 @@ DnD Finder is a meetup clone for finding DnD groups.
 * Logged in users can edit characters.
 * Logged in users can assign characters to groups.
 
-## 7. CBONUS - Stat
+## 7. BONUS - Stats
 
 * Logged in users can see their stats
